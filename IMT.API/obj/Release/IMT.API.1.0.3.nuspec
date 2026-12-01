@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>IMT.API</id>
+    <version>1.0.3</version>
+    <title>Intersection Marking Tool API</title>
+    <authors>MacSergey</authors>
+    <icon>IMTLogo.png</icon>
+    <projectUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2472062376</projectUrl>
+    <description>API for Intersection Marking Tool</description>
+    <tags>CSL IMT API Marking Mod</tags>
+    <repository type="https://github.com/MacSergey/NodeMarkup" commit="cbc3ec268073711c09af995c3d0b363904fd520e" />
+    <dependencies>
+      <group targetFramework=".NETFramework3.5" />
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System.Xml.Linq" targetFramework=".NETFramework3.5" />
+    </frameworkAssemblies>
+  </metadata>
+  <files>
+    <file src="D:\Utilisateurs\maxen\Downloads\Intersection Marking Tool 1.15\IMT.API\bin\Release\net35\IntersectionMarkingTool.API.dll" target="lib\net35\IntersectionMarkingTool.API.dll" />
+    <file src="D:\Utilisateurs\maxen\Downloads\Intersection Marking Tool 1.15\Workshop\IMTLogo.png" target="\IMTLogo.png" />
+  </files>
+</package>
